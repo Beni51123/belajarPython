@@ -1,2 +1,1 @@
-# belajarPython
-belajar python pemula
+# resolusi saya ditahun ini 2026
