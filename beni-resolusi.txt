@@ -3,3 +3,4 @@ resulusi tahun ini
 - hidup sehat
 - bisa bekerja sama dengan para expert
 - ingin belajar AI dan machine learning
+- belajar python dasar
